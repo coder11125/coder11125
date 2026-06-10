@@ -10,6 +10,7 @@ I build tools, games, and AI-powered apps — mostly in TypeScript, Go, and Svel
 |---|---|---|---|
 | [QuasarAI](https://github.com/coder11125/QuasarAI) | Multi-provider AI chat with BYOK and encrypted cross-device sync | JS, Node, Tailwind | [quasar-ai-two.vercel.app](https://quasar-ai-two.vercel.app) |
 | [gmux](https://github.com/coder11125/gmux) | tmux + git worktrees for running multiple AI agents in parallel | TypeScript, Bun | — |
+| [io](https://github.com/coder11125/io) | Rust coding agent with multi-provider support | Rust, Serde, Tokio| — |
 | [nocturne](https://github.com/coder11125/nocturne) | Nightly AI agent that cleans up your codebase while you sleep | Go | — |
 | [patchwork](https://github.com/coder11125/patchwork) | Autonomous dependency upgrade framework for polyglot repos | Go | [patchwork-eta.vercel.app](https://patchwork-eta.vercel.app) |
 | [oh-my-git](https://github.com/coder11125/oh-my-git) | Human-friendly Git wrapper that replaces cryptic errors with plain English | TypeScript, Node | [ohmygit-ebon.vercel.app](https://ohmygit-ebon.vercel.app) |
