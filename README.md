@@ -33,3 +33,4 @@ I build tools, games, and AI-powered apps — mostly in TypeScript, Go, and Svel
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-%23E05D44?style=flat&logo=rust&logoColor=white)
